@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="tr" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hafta 7 - Etkinlik Kayıt | Web Programlama</title>
+
+  <!-- Bootstrap 5.3.3 CSS (CDN) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap Icons (opsiyonel - ikonlar için) -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+  />
+
+  <!-- Sayfaya özel ek stiller (minimum) -->
+  <link rel="stylesheet" href="styles/hafta7.css" />
+</head>
+<body>
+
+  <!-- ============================ -->
+  <!-- 1) NAVBAR                    -->
+  <!-- ============================ -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <i class="bi bi-calendar-event"></i> Hafta 7 Etkinlik
+      </a>
+
+      <!-- Mobil menü butonu -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navMenu"
+        aria-controls="navMenu"
+        aria-expanded="false"
+        aria-label="Menüyü aç/kapa"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link" href="#hero">Ana Bölüm</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#kartlar">Etkinlikler</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#form">Başvuru</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Ana Sayfa</a>
+          </li>
+          <li class="nav-item">
+            <!-- Tema değiştirme butonu (JavaScript ile çalışır) -->
+            <button
+              id="temaButonu"
+              class="btn btn-outline-primary btn-sm"
+              type="button"
+            >
+              <i class="bi bi-moon-stars"></i> Tema Değiştir
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================ -->
+  <!-- 2) HERO BÖLÜMÜ               -->
+  <!-- ============================ -->
+  <header id="hero" class="py-5 bg-body-secondary">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <h1 class="display-5 fw-bold mb-3">
+            Etkinliklere Kayıt Ol, Yeni Şeyler Öğren
+          </h1>
+          <p class="lead text-secondary mb-4">
+            Bu sayfa, Web Programlama dersi 7. hafta laboratuvarı için
+            hazırlanmıştır. Bootstrap bileşenleri ve JavaScript etkileşimleri
+            kullanılarak responsive bir etkinlik kayıt arayüzü oluşturulmuştur.
+          </p>
+
+          <!-- En az 2 buton -->
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#form" class="btn btn-primary btn-lg">
+              <i class="bi bi-pencil-square"></i> Hemen Başvur
+            </a>
+            <a href="#kartlar" class="btn btn-outline-secondary btn-lg">
+              <i class="bi bi-info-circle"></i> Etkinlikleri Gör
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-5 text-center">
+          <!-- Basit bir görsel placeholder (CDN üzerinden ücretsiz görsel) -->
+          <div class="p-4 bg-body rounded-4 shadow-sm">
+            <i class="bi bi-people-fill display-1 text-primary"></i>
+            <h4 class="mt-3">100+ Katılımcı</h4>
+            <p class="mb-0 text-secondary">
+              Önceki etkinliklerimizde olduğu gibi, sizi de aramızda görmek
+              isteriz.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================ -->
+  <!-- 3) KART BÖLÜMÜ (En az 3)    -->
+  <!-- ============================ -->
+  <section id="kartlar" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Yaklaşan Etkinlikler</h2>
+        <p class="text-secondary">
+          Aşağıdan ilgi alanına göre etkinlik seçebilir, başvuru formuyla
+          kayıt yaptırabilirsin.
+        </p>
+      </div>
+
+      <!-- Bootstrap grid: 3 kart -->
+      <div class="row g-4">
+
+        <!-- Kart 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm rounded-4 border-0">
+            <div class="card-body">
+              <div class="text-primary mb-3">
+                <i class="bi bi-code-slash fs-1"></i>
+              </div>
+              <h3 class="h5 card-title">Yazılım Atölyesi</h3>
+              <p class="card-text text-secondary">
+                JavaScript ve modern web geliştirme üzerine uygulamalı bir
+                atölye. Başlangıç ve orta seviye için uygundur.
+              </p>
+              <span class="badge text-bg-primary">Online</span>
+              <span class="badge text-bg-secondary">3 Saat</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kart 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm rounded-4 border-0">
+            <div class="card-body">
+              <div class="text-success mb-3">
+                <i class="bi bi-mic-fill fs-1"></i>
+              </div>
+              <h3 class="h5 card-title">Kariyer Söyleşisi</h3>
+              <p class="card-text text-secondary">
+                Sektörden konukların katılımıyla mezuniyet sonrası kariyer
+                planlaması üzerine bir söyleşi etkinliği.
+              </p>
+              <span class="badge text-bg-success">Yüz Yüze</span>
+              <span class="badge text-bg-secondary">2 Saat</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kart 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm rounded-4 border-0">
+            <div class="card-body">
+              <div class="text-warning mb-3">
+                <i class="bi bi-trophy-fill fs-1"></i>
+              </div>
+              <h3 class="h5 card-title">Mini Hackathon</h3>
+              <p class="card-text text-secondary">
+                Takımlar halinde 24 saatte proje üretip jüriye sunum
+                yapacağın yarışma temalı etkinlik.
+              </p>
+              <span class="badge text-bg-warning">Yarışma</span>
+              <span class="badge text-bg-secondary">24 Saat</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ -->
+  <!-- 4) BAŞVURU FORMU             -->
+  <!-- ============================ -->
+  <section id="form" class="py-5 bg-body-tertiary">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+          <div class="card shadow-sm rounded-4 border-0">
+            <div class="card-body p-4 p-md-5">
+              <h2 class="fw-bold mb-1">Başvuru Formu</h2>
+              <p class="text-secondary mb-4">
+                Aşağıdaki alanları doldurarak ilgilendiğin etkinliğe başvur.
+              </p>
+
+              <!-- Uyarı alanı (eksik alan varsa burada görünür) -->
+              <div
+                id="uyariAlani"
+                class="alert alert-danger d-none"
+                role="alert"
+              ></div>
+
+              <!-- Form -->
+              <form id="basvuruFormu" novalidate>
+
+                <div class="row g-3">
+
+                  <!-- Ad Soyad -->
+                  <div class="col-md-6">
+                    <label for="adSoyad" class="form-label">Ad Soyad</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="adSoyad"
+                      placeholder="Örn: Taha Yılmaz"
+                    />
+                  </div>
+
+                  <!-- E-posta -->
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">E-posta</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      placeholder="ornek@mail.com"
+                    />
+                  </div>
+
+                  <!-- Telefon -->
+                  <div class="col-md-6">
+                    <label for="telefon" class="form-label">Telefon</label>
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="telefon"
+                      placeholder="0 5XX XXX XX XX"
+                    />
+                  </div>
+
+                  <!-- Etkinlik Türü -->
+                  <div class="col-md-6">
+                    <label for="etkinlikTuru" class="form-label">
+                      Etkinlik Türü
+                    </label>
+                    <select id="etkinlikTuru" class="form-select">
+                      <option value="">Seçiniz...</option>
+                      <option value="Yazılım Atölyesi">Yazılım Atölyesi</option>
+                      <option value="Kariyer Söyleşisi">Kariyer Söyleşisi</option>
+                      <option value="Mini Hackathon">Mini Hackathon</option>
+                    </select>
+                  </div>
+
+                  <!-- Katılım Seviyesi -->
+                  <div class="col-md-6">
+                    <label for="seviye" class="form-label">
+                      Katılım Seviyesi
+                    </label>
+                    <select id="seviye" class="form-select">
+                      <option value="">Seçiniz...</option>
+                      <option value="Başlangıç">Başlangıç</option>
+                      <option value="Orta">Orta</option>
+                      <option value="İleri">İleri</option>
+                    </select>
+                  </div>
+
+                  <!-- Kısa Not / Açıklama -->
+                  <div class="col-12">
+                    <label for="not" class="form-label">
+                      Kısa Not / Açıklama
+                    </label>
+                    <textarea
+                      id="not"
+                      class="form-control"
+                      rows="3"
+                      placeholder="Beklentilerini veya bizimle paylaşmak istediğin bir notu yazabilirsin..."
+                    ></textarea>
+                  </div>
+
+                  <!-- KVKK Onay Checkbox -->
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="kvkk"
+                      />
+                      <label class="form-check-label" for="kvkk">
+                        KVKK metnini okudum, onaylıyorum.
+                      </label>
+                    </div>
+                  </div>
+
+                  <!-- Gönder Butonu -->
+                  <div class="col-12 d-flex flex-wrap gap-2 mt-2">
+                    <button type="submit" class="btn btn-primary">
+                      <i class="bi bi-send"></i> Başvuruyu Gönder
+                    </button>
+                    <button
+                      type="reset"
+                      id="temizleButonu"
+                      class="btn btn-outline-secondary"
+                    >
+                      <i class="bi bi-x-circle"></i> Temizle
+                    </button>
+                  </div>
+
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ -->
+  <!-- 5) DİNAMİK SONUÇ ALANI       -->
+  <!-- ============================ -->
+  <section id="sonucBolumu" class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h2 class="fw-bold text-center mb-4">Başvuru Özeti</h2>
+
+          <!-- JS, başarılı submit'te buranın içine kart basacak -->
+          <div id="sonucAlani">
+            <div class="alert alert-info text-center mb-0">
+              Henüz başvuru yapılmadı. Formu doldurup gönderdiğinde özet burada
+              görünecek.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ -->
+  <!-- 6) FOOTER                    -->
+  <!-- ============================ -->
+  <footer class="py-4 bg-body-tertiary border-top">
+    <div class="container text-center">
+      <p class="mb-1 fw-semibold">
+        Web Programlama - Hafta 7 Laboratuvarı
+      </p>
+      <p class="mb-0 small text-secondary">
+        Bootstrap 5.3.3 + JavaScript ile hazırlanmıştır.
+        &copy; <span id="yil"></span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 JS Bundle (Popper dahil) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Sayfaya özel JavaScript -->
+  <script src="scripts/hafta7.js"></script>
+</body>
+</html>
